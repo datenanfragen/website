@@ -7,6 +7,8 @@ Willkommen auf unserer Presseseite. Für Presseanfragen, kontaktiere uns bitte u
 
 ## Presse- und Forschungsspiegel
 
+Englischsprachige Erwähnungen finden sich auf unserer [englischen Presseseite](https://www.datarequests.org/verein/press).
+
 * netzpolitik.org: [*Sieben Werkzeuge für den Online-Rabatz*](https://netzpolitik.org/2025/digital-fights-sieben-werkzeuge-fuer-den-online-rabatz/), 20. November 2025
 * netzpolitik.org: [*Wetter Online lässt Daten tröpfeln*](https://netzpolitik.org/2025/databroker-files-wetter-online-laesst-daten-troepfeln/), 20. Juni 2025
 * Kuketz-Blog: [*Datenschutz: Was Patienten zu Doctolib und ihren Rechten wissen müssen*](https://www.kuketz-blog.de/datenschutz-was-patienten-zu-doctolib-und-ihren-rechten-wissen-muessen/), 04. November 2024
@@ -26,7 +28,5 @@ Willkommen auf unserer Presseseite. Für Presseanfragen, kontaktiere uns bitte u
 * ifun.de: [*Datenanfragen.de: Tolle Seite für DSGVO-Schreiben und Muster*](https://www.ifun.de/datenanfragen-de-tolle-seite-fuer-dsgvo-schreiben-und-muster-164724/), 08. Januar 2021
 * Code for Germany: [*OK Lab Berlin - Rückblick auf unsere Vortragsreihe 2020*](https://codefor.de/blog/code-for-berlin-talks/), 14. Dezember 2020
 * Bayerisches Ärzteblatt: [*Persönliche Daten überall*](https://www.bayerisches-aerzteblatt.de/fileadmin/aerzteblatt/ausgaben/2020/03/einzelpdf/BAEBL_3_2020_112_113.pdf), März 2020
-
-Weitere Erwähnungen finden sich auf unserer [englischen Presseseite](https://www.datarequests.org/verein/press).
 
 ## Pressemitteilungen
