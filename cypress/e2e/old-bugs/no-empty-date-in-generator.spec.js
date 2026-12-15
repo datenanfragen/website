@@ -5,13 +5,25 @@ import { isOn, skipOn } from '@cypress/skip-test';
  */
 
 describe('Requests without a date should not be allowed', () => {
+    it('starts with the local date just before midnight', () => {
+        skipOn(isOn('production'));
+
+        cy.clock(new Date(2024, 11, 31, 23, 59).getTime(), ['Date']);
+        cy.visit('/g');
+        cy.contains('Information block').click();
+        cy.get('#request-date').should('have.value', '2024-12-31');
+    });
+
     it('Deleting the date should reset to today', () => {
         skipOn(isOn('production'));
 
+        cy.clock(new Date(2025, 0, 1, 0, 1).getTime(), ['Date']);
         cy.visit('/g');
 
         cy.contains('Information block').click();
-        cy.get('#request-date').clear();
+        cy.get('#request-date').should('have.value', '2025-01-01').clear();
+        cy.get('#request-date').blur();
+        cy.get('#request-date').should('have.value', '2025-01-01');
 
         cy.contains('Send email').click();
         cy.get('.dropdown-container').contains('Copy text manually').should('be.visible');
@@ -26,7 +38,7 @@ describe('Requests without a date should not be allowed', () => {
                         expect(store._hasHydrated, 'Store should be hydrated').to.be.equal(true);
                         return store.proceedings[reference].messages[`${reference}-00`];
                     })
-                    .then((i) => expect(i.date.toDateString()).to.equal(new Date().toDateString()))
+                    .then((i) => expect(i.date.toISOString().substring(0, 10)).to.equal('2025-01-01'))
                     .then(() => {
                         cy.visit('/my-requests');
 
