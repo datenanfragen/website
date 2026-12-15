@@ -70,6 +70,13 @@ export function isFieldEmpty(field: IdDataElement) {
     return true;
 }
 
+/** A date input expects a calendar date, not the UTC date of the instant. */
+export const localRequestDate = (date: Date) => {
+    const month = String(date.getMonth() + 1).padStart(2, '0');
+    const day = String(date.getDate()).padStart(2, '0');
+    return `${date.getFullYear()}-${month}-${day}`;
+};
+
 export const defaultRequest = (language: RequestLanguage): AccessRequest => {
     const today = new Date();
 
@@ -77,7 +84,7 @@ export const defaultRequest = (language: RequestLanguage): AccessRequest => {
         type: 'access',
         transport_medium: 'email',
         reference: generateReference(today),
-        date: today.toISOString().substring(0, 10),
+        date: localRequestDate(today),
         recipient_address: '',
         email: '',
         signature: { type: 'text', name: '' },

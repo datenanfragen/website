@@ -7,7 +7,7 @@ import { Accordion } from '../Accordion';
 import { RequestTypeChooser } from './RequestTypeChooser';
 import { RecipientInput } from './RecipientInput';
 import { TransportMediumChooser } from './TransportMediumChooser';
-import { TRANSPORT_MEDIA } from '../../Utility/requests';
+import { localRequestDate, TRANSPORT_MEDIA } from '../../Utility/requests';
 import { useGeneratorStore } from '../../store/generator';
 import { RequestFlags } from './RequestFlags';
 import { CustomRequestInput } from './CustomRequestInput';
@@ -102,9 +102,7 @@ export const RequestForm = (props: RequestFormProps) => {
                                         id="request-date"
                                         className="form-element"
                                         onChange={(e) => setDate(e.currentTarget.value)}
-                                        onBlur={(e) =>
-                                            !e.currentTarget.value && setDate(new Date().toISOString().substring(0, 10))
-                                        }
+                                        onBlur={(e) => !e.currentTarget.value && setDate(localRequestDate(new Date()))}
                                         value={date}
                                         required
                                     />
